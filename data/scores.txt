@@ -1,0 +1,6 @@
+setareh,0
+star,4
+far,7
+sina,0
+fari,7
+hamoooom,0
